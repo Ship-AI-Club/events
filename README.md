@@ -27,6 +27,6 @@ Every Socratic Night runs the same way: a short AI news briefing, then Socratic 
 ## Elsewhere
 
 Website: https://www.shipai.club
-Meetup: https://www.meetup.com/ship-ai/
+Meetup: https://www.meetup.com/shipai/
 Luma: https://luma.com/shipai
 Discord: https://discord.gg/kZSJMNveYM
